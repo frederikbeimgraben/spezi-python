@@ -26,9 +26,6 @@ specs/
 | [S/python/docs/000003](/specs/style/python/docs/000003_docstrings.md) | Python code is documented in Google-style docstrings | approved |
 | [S/python/errors/000011](/specs/style/python/errors/000011_base-exception.md) | A Python package has one base exception class | approved |
 | [S/python/errors/000012](/specs/style/python/errors/000012_entry-point-catch.md) | The entry point catches only the base exception | approved |
-| [S/python/errors/000013](/specs/style/python/errors/000013_named-except.md) | An except clause names a concrete class | approved |
-| [S/python/errors/000014](/specs/style/python/errors/000014_no-silent-except.md) | Python code does not ignore an error silently | approved |
-| [S/python/errors/000015](/specs/style/python/errors/000015_raise-from.md) | A new exception in an except clause names its cause | approved |
 | [S/python/functional/000004](/specs/style/python/functional/000004_python-means.md) | Python code uses fixed means for the functional style | approved |
 | [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |
 | [S/python/lint/000006](/specs/style/python/lint/000006_ruff-format.md) | ruff format changes nothing | approved |
