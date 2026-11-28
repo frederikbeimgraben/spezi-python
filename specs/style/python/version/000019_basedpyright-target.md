@@ -2,7 +2,7 @@
 id: "000019"
 title: The Python version of basedpyright is 3.13
 kind: style
-status: approved
+status: draft
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null
@@ -16,3 +16,5 @@ scope:
 
 Reason: basedpyright then checks the code against the typing features of Python 3.13
 (spec 000001).
+
+Test: `pythonVersion = "3.13"` in `[tool.basedpyright]` of `pyproject.toml`.
