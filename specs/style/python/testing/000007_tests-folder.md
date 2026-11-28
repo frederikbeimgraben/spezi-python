@@ -2,7 +2,7 @@
 id: "000007"
 title: Python tests are files test_<topic>.py in tests/
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

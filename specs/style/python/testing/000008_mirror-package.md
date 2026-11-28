@@ -2,7 +2,7 @@
 id: "000008"
 title: tests/ mirrors the folders of a package with subpackages
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null
