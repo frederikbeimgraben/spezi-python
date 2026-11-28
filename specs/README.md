@@ -50,6 +50,7 @@ specs/
 | [S/python/typing/000002](/specs/style/python/typing/000002_strict-types.md) | basedpyright reports no error | approved |
 | [S/python/typing/000020](/specs/style/python/typing/000020_no-explicit-any.md) | Python code uses no explicit Any | approved |
 | [S/python/typing/000021](/specs/style/python/typing/000021_closed-sets.md) | A closed set of values is an Enum or a Literal | approved |
+| [S/python/typing/000035](/specs/style/python/typing/000035_strict-mode.md) | basedpyright checks in the strict mode | draft |
 | [S/python/version/000001](/specs/style/python/version/000001_python-313.md) | Python code needs Python 3.13 or later | approved |
 | [S/python/version/000018](/specs/style/python/version/000018_ruff-target.md) | The target version of ruff is Python 3.13 | approved |
 | [S/python/version/000019](/specs/style/python/version/000019_basedpyright-target.md) | The Python version of basedpyright is 3.13 | approved |
