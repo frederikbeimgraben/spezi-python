@@ -2,7 +2,7 @@
 id: "000008"
 title: Python code raises the errors of its package and catches only named classes
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

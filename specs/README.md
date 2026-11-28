@@ -24,7 +24,7 @@ specs/
 | ID | Title | Status |
 | --- | --- | --- |
 | [S/python/docs/000003](/specs/style/python/docs/000003_docstrings.md) | Python code is documented in Google-style docstrings | approved |
-| [S/python/errors/000008](/specs/style/python/errors/000008_exceptions.md) | Python code raises the errors of its package and catches only named classes | draft |
+| [S/python/errors/000008](/specs/style/python/errors/000008_exceptions.md) | Python code raises the errors of its package and catches only named classes | approved |
 | [S/python/functional/000004](/specs/style/python/functional/000004_python-means.md) | Python code uses fixed means for the functional style | approved |
 | [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |
 | [S/python/lint/000006](/specs/style/python/lint/000006_ruff-format.md) | ruff format changes nothing | approved |
