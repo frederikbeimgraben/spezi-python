@@ -12,8 +12,7 @@ scope:
 
 # A Python package has one base exception class
 
-A Python package must have one base class for its own exceptions, for example `KitError`. Each
-exception class of the package must be a subclass of this base class.
+A Python package must have one base class for its own exceptions, for example `KitError`.
 
 Reason: A caller catches each expected error of the package with one class.
 

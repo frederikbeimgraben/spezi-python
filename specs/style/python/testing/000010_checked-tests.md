@@ -12,7 +12,8 @@ scope:
 
 # The code checks also apply to the tests
 
-The rules (spec 000002), (spec 000003), (spec 000005) and (spec 000006) must also apply to the code in `tests/`.
+These rules must also apply to the code in `tests/`:
+(spec 000002, 000003, 000005, 000006, 000020, 000021, 000022, 000028, 000029, 000030).
 
 Reason: Tests are code. One set of tools then checks all code.
 

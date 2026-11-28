@@ -23,19 +23,36 @@ specs/
 
 | ID | Title | Status |
 | --- | --- | --- |
-| [S/python/docs/000003](/specs/style/python/docs/000003_docstrings.md) | Python code is documented in Google-style docstrings | approved |
+| [S/python/docs/000003](/specs/style/python/docs/000003_docstrings.md) | Each module, class and function has a docstring | approved |
+| [S/python/docs/000022](/specs/style/python/docs/000022_no-body-comments.md) | A function body holds no comment | approved |
 | [S/python/errors/000011](/specs/style/python/errors/000011_base-exception.md) | A Python package has one base exception class | approved |
 | [S/python/errors/000012](/specs/style/python/errors/000012_entry-point-catch.md) | The entry point catches only the base exception | approved |
-| [S/python/functional/000004](/specs/style/python/functional/000004_python-means.md) | Python code uses fixed means for the functional style | approved |
+| [S/python/errors/000034](/specs/style/python/errors/000034_exception-subclass.md) | Each exception class of a package is a subclass of its base exception | approved |
+| [S/python/functional/000004](/specs/style/python/functional/000004_python-means.md) | Python code binds a local once | approved |
+| [S/python/functional/000023](/specs/style/python/functional/000023_no-mutation-means.md) | Python code changes no value in place | approved |
+| [S/python/functional/000024](/specs/style/python/functional/000024_comprehension-means.md) | Python code builds a value with a comprehension | approved |
+| [S/python/functional/000025](/specs/style/python/functional/000025_assert-never.md) | A match that the type checker cannot see as exhaustive ends with assert_never | approved |
+| [S/python/functional/000026](/specs/style/python/functional/000026_frozen-dataclass.md) | A Python data type is a frozen dataclass with slots | approved |
+| [S/python/functional/000027](/specs/style/python/functional/000027_immutable-field-types.md) | A collection field has the type tuple, frozenset or Mapping | approved |
 | [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |
 | [S/python/lint/000006](/specs/style/python/lint/000006_ruff-format.md) | ruff format changes nothing | approved |
+| [S/python/lint/000028](/specs/style/python/lint/000028_ruff-rules.md) | The rule selection of ruff holds these rules | approved |
+| [S/python/lint/000029](/specs/style/python/lint/000029_explicit-selection.md) | The rule selection of ruff is an explicit list | approved |
+| [S/python/lint/000030](/specs/style/python/lint/000030_noqa.md) | Code turns off a ruff rule only when it cannot obey it | approved |
 | [S/python/naming/000017](/specs/style/python/naming/000017_private-names.md) | A name that a module does not export starts with _ | approved |
-| [S/python/testing/000007](/specs/style/python/testing/000007_tests-folder.md) | Python tests are files test_<topic>.py in tests/ | approved |
+| [S/python/testing/000007](/specs/style/python/testing/000007_tests-folder.md) | Python tests are in tests/ | approved |
 | [S/python/testing/000008](/specs/style/python/testing/000008_mirror-package.md) | tests/ mirrors the folders of a package with subpackages | approved |
-| [S/python/testing/000009](/specs/style/python/testing/000009_test-functions.md) | A Python test is a pytest function with assert | approved |
+| [S/python/testing/000009](/specs/style/python/testing/000009_test-functions.md) | A Python test is a function test_<behavior> | approved |
 | [S/python/testing/000010](/specs/style/python/testing/000010_checked-tests.md) | The code checks also apply to the tests | approved |
-| [S/python/typing/000002](/specs/style/python/typing/000002_strict-types.md) | Python code is strictly typed | approved |
+| [S/python/testing/000031](/specs/style/python/testing/000031_test-file-names.md) | A Python test file has the name test_<topic>.py | approved |
+| [S/python/testing/000032](/specs/style/python/testing/000032_assert-checks.md) | A Python test checks its result with assert | approved |
+| [S/python/testing/000033](/specs/style/python/testing/000033_no-test-classes.md) | A Python test is not in a class | approved |
+| [S/python/typing/000002](/specs/style/python/typing/000002_strict-types.md) | basedpyright reports no error | approved |
+| [S/python/typing/000020](/specs/style/python/typing/000020_no-explicit-any.md) | Python code uses no explicit Any | approved |
+| [S/python/typing/000021](/specs/style/python/typing/000021_closed-sets.md) | A closed set of values is an Enum or a Literal | approved |
 | [S/python/version/000001](/specs/style/python/version/000001_python-313.md) | Python code needs Python 3.13 or later | approved |
+| [S/python/version/000018](/specs/style/python/version/000018_ruff-target.md) | The target version of ruff is Python 3.13 | approved |
+| [S/python/version/000019](/specs/style/python/version/000019_basedpyright-target.md) | The Python version of basedpyright is 3.13 | approved |
 
 ## Upstream
 
@@ -44,13 +61,19 @@ The rules of different repositories that apply to this project (spec github.com/
 | ID | Title | Status |
 | --- | --- | --- |
 | [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000001](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000001_body-shape.md) | A function body has one shape | approved |
-| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000002](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000002_readability-limit.md) | Readability limits the single expression | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000002](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000002_readability-limit.md) | An expression is at most three levels deep | approved |
 | [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000003](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000003_bind-once.md) | A local is bound once | approved |
 | [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000004](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000004_no-mutation.md) | A value is not mutated | approved |
 | [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000005](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000005_comprehensions.md) | Comprehensions instead of loops | approved |
-| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000006](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000006_exhaustive-match.md) | A branch on one value is an exhaustive match | approved |
-| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000007](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000007_frozen-data.md) | Data types are frozen by default | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000006](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000006_exhaustive-match.md) | A match is exhaustive | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000007](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000007_frozen-data.md) | A data type is immutable | approved |
 | [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000008](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000008_exceptions.md) | The exceptions of the functional style are named | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000009](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000009_readability-length.md) | An expression has at most 8 lines | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000010](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000010_effect-loop.md) | A loop that only causes effects is a for statement | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000011](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000011_match-from-three.md) | A branch with three or more outcomes is a match | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000012](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000012_two-outcomes.md) | A branch with two outcomes is a conditional expression | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000013](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000013_flat-conditional.md) | A conditional expression is nested at most one level | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000014](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000014_frozen-fields.md) | The collection fields of a data type are immutable | approved |
 | [github.com/frederikbeimgraben/spezi:A/work/approval/000045](/specs/.upstream/github.com/frederikbeimgraben/spezi/agents/work/approval/000045_one-spec-per-question.md) | An agent asks for the approval of one spec in one question | approved |
 | [github.com/frederikbeimgraben/spezi:A/work/approval/000046](/specs/.upstream/github.com/frederikbeimgraben/spezi/agents/work/approval/000046_show-the-whole-spec.md) | An agent shows the whole spec for its approval | approved |
 | [github.com/frederikbeimgraben/spezi:A/work/questions/000043](/specs/.upstream/github.com/frederikbeimgraben/spezi/agents/work/questions/000043_ask-each-detail.md) | An agent asks the user about each open detail | approved |

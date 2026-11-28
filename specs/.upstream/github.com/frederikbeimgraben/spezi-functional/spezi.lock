@@ -2,6 +2,6 @@
 
 [upstream."github.com/frederikbeimgraben/spezi"]
 ref = "main"
-commit = "ddb8d7ca1687fbe5a50005e9eb7904d61b332874"
+commit = "8164a507e28484685f32971784dce6bac15e58b1"
 include = []
-hash = "sha256-sRRdMEVwtOnYFyZpNkMygFSxbfMB4ZPz5LtTkgaYMWM="
+hash = "sha256-8Z69I5UsEvOxbDDvU+gQhsOE7cdYRvOTCmyK5OqpK70="
