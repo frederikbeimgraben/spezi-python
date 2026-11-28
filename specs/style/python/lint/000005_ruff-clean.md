@@ -24,7 +24,7 @@ must be an explicit list of rules, and it must contain these rules:
 | `TID252` with `ban-relative-imports = "all"` | Imports are absolute. |
 | `F403` | Code has no star import. |
 | `I` | Imports are in the order of ruff. |
-| `PT009`, `PT027` | A test does not use the checks of `unittest` (000009). |
+| `PT009`, `PT027` | A test does not use the checks of `unittest` (spec 000009). |
 
 Code must not turn off a rule with `# noqa`, except for a rule that the code cannot obey, with the
 rule code in the comment.

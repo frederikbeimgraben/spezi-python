@@ -40,7 +40,7 @@ For each repository of `transitive`, these rules apply:
 | --- | --- |
 | The repository is `repo` of `spezi.toml`, the project itself. | No copy. |
 | The repository has its own table in `spezi.toml`. | No copy from `transitive`. The direct table wins. |
-| Else | A copy below `specs/.upstream/<repo>/` (000048), at the `commit` that the `spezi.lock` of the direct upstream names for it, with its `include` from that entry. |
+| Else | A copy below `specs/.upstream/<repo>/` (spec 000048), at the `commit` that the `spezi.lock` of the direct upstream names for it, with its `include` from that entry. |
 
 The copy of each direct upstream must hold its `spezi.lock` as `specs/.upstream/<repo>/spezi.lock`,
 unchanged. The copy of a transitive upstream must not hold a `spezi.lock`.
@@ -50,8 +50,9 @@ hold the union of the two `include` lists. An empty `include` is all rules. When
 different commits, `spezi check` must show an error that names the repository and both direct
 upstreams. A table for the repository in `spezi.toml` of the project removes the error.
 
-A copy of a transitive upstream follows 000048 and 000049 like a copy of a direct upstream.
-Only `spezi init`, `spezi add` and `spezi update` must change `transitive` (000085).
+A copy of a transitive upstream follows the same rules as a copy of a direct upstream
+(spec 000048, 000049).
+Only `spezi init`, `spezi add` and `spezi update` must change `transitive` (spec 000085).
 
 Reason: A rule of an upstream can refer to a rule of its own upstream. The copy of that
 upstream makes the reference readable without a network. The commit of the upstream's
@@ -59,7 +60,11 @@ upstream makes the reference readable without a network. The commit of the upstr
 for example when two repositories copy the rules of each other. The copy of `spezi.lock` lets
 the check find a conflict without a network. A conflict of two commits needs a decision of a person.
 
-Test: `spezi check` checks that each repository of `transitive` has a copy or is skipped by the
-table above, that the commit and the `include` of each copy agree with the `spezi.lock` of its
-direct upstreams in their `specs/.upstream/<repo>/spezi.lock`, and that no two direct upstreams
-name different commits. The check uses no network.
+Test: `spezi check` checks these conditions:
+
+- Each repository of `transitive` has a copy, or the table above skips it.
+- The commit and the `include` of each copy agree with the `spezi.lock` of its direct upstreams
+  in their `specs/.upstream/<repo>/spezi.lock`.
+- No two direct upstreams name different commits.
+
+The check uses no network.

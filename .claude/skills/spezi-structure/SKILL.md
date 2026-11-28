@@ -5,13 +5,14 @@ description: Write or update a structure spec in specs/structures/, a UML diagra
 
 # Write a structure spec
 
-The rules are 000033 to 000039 in `specs/conventions/specs/structures/`.
+The rules are in `specs/conventions/specs/structures/`
+(spec github.com/frederikbeimgraben/spezi:000033, github.com/frederikbeimgraben/spezi:000034, github.com/frederikbeimgraben/spezi:000035, github.com/frederikbeimgraben/spezi:000036, github.com/frederikbeimgraben/spezi:000037, github.com/frederikbeimgraben/spezi:000038, github.com/frederikbeimgraben/spezi:000039).
 
 ## Steps
 
-1. Choose one structure. One spec shows one diagram (000033). Split a structure with more than
-   25 elements (000037), for example one spec for each module.
-2. Choose the diagram type and set `diagram` (000034):
+1. Choose one structure. One spec shows one diagram (spec github.com/frederikbeimgraben/spezi:000033). Split a structure with more than
+   25 elements (spec github.com/frederikbeimgraben/spezi:000037), for example one spec for each module.
+2. Choose the diagram type and set `diagram` (spec github.com/frederikbeimgraben/spezi:000034):
 
    | `diagram` | First line | Use for |
    | --- | --- | --- |
@@ -22,25 +23,25 @@ The rules are 000033 to 000039 in `specs/conventions/specs/structures/`.
    | `component` | `flowchart` | Services, modules and their connections. |
 
 3. Run `spezi new structure <area>/<topic> <name> "<title>" --scope <path>`. It copies
-   `specs/.templates/TEMPLATE-structure.md` and gives the number (000008).
-4. Read the code. Draw what the code does now, not a plan (000038). For a plan, set
+   `specs/.templates/TEMPLATE-structure.md` and gives the number (spec github.com/frederikbeimgraben/spezi:000008).
+4. Read the code. Draw what the code does now, not a plan (spec github.com/frederikbeimgraben/spezi:000038). For a plan, set
    `status: draft` and `implementation: null`.
 5. Write the diagram:
    - Use the names of the code, so that a search finds them.
-   - Do not use `style`, `classDef`, `linkStyle`, `click`, `cssClass` or `:::` (000034).
+   - Do not use `style`, `classDef`, `linkStyle`, `click`, `cssClass` or `:::` (spec github.com/frederikbeimgraben/spezi:000034).
    - Give each relation a short label.
 6. Fill `## Elements`: one row for each element, with the name of the diagram, the path of the
-   code (or `-` for an external part) and one sentence of meaning (000035, 000036).
+   code (or `-` for an external part) and one sentence of meaning (spec github.com/frederikbeimgraben/spezi:000035, github.com/frederikbeimgraben/spezi:000036).
 7. Write the rule text: which part of the code must agree with the diagram. Use `must`.
-8. Put the element paths, or their folders, in `implementation` (000036).
-9. Add the number to `structures` of each rule that depends on the structure (000039).
+8. Put the element paths, or their folders, in `implementation` (spec github.com/frederikbeimgraben/spezi:000036).
+9. Add the number to `structures` of each rule that depends on the structure (spec github.com/frederikbeimgraben/spezi:000039).
 10. Run `spezi install`. Fix each error.
 11. Look at the diagram in the GitHub preview of the pull request. GitHub draws Mermaid blocks.
 
 ## Keep a structure spec current
 
 A pull request that adds, removes or renames an element or a relation must change the diagram
-too (000038). Search `specs/structures/` for the changed path:
+too (spec github.com/frederikbeimgraben/spezi:000038). Search `specs/structures/` for the changed path:
 
 ```sh
 grep -rl "<changed path>" specs/structures
