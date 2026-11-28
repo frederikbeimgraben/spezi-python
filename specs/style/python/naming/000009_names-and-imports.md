@@ -22,4 +22,5 @@ a relative import or `import *`. The imports must be in the order that ruff sort
 Reason: The form of a name tells its kind, and `_` tells that the name is not part of the
 interface. An absolute import tells the source of a name without more context.
 
-Test: The ruff rules `N`, `I`, `TID252` and `F403`. A review checks the names with `_`.
+Test: The ruff rules `N`, `I`, `F403` and `TID252` with `ban-relative-imports = "all"`. A
+review checks the names with `_`.
