@@ -15,4 +15,4 @@ scope:
 A data type must be immutable unless a write needs it. Its collection fields must be
 immutable collections too.
 
-Reason: 000004 needs data that cannot change.
+Reason: (spec 000004) needs data that cannot change.

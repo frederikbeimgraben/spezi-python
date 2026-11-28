@@ -3,10 +3,10 @@
 The binding rules of this project. The kind folders of `specs/` hold the rules
 of the project, `specs/.upstream/` the rules of different repositories and
 `specs/.templates/` the templates. The command `spezi install` writes this
-file. Do not change it by hand (000007).
+file. Do not change it by hand (spec 000007).
 
 A new spec starts with
-`spezi new <kind> <area>/<topic> <name> "<title>" --scope <path>` (000008).
+`spezi new <kind> <area>/<topic> <name> "<title>" --scope <path>` (spec 000008).
 
 ## Tree
 
@@ -17,8 +17,6 @@ specs/
       cli/  add, agents, check, configure, init, install, list, lsp, mcp, migrate, new, output, questions, remove, resolve, search, settings, setup-ide, show, update
   structures/
     specs/  lifecycle, model
-  style/
-    shared/  functional
   conventions/
     specs/  content, decisions, format, layout, protocols, references, structures
   workflow/
@@ -27,6 +25,7 @@ specs/
   agents/
     work/  approval, questions
   .upstream/
+    github.com/frederikbeimgraben/spezi-functional/
     github.com/frederikbeimgraben/spezi-python/
 ```
 
@@ -57,7 +56,7 @@ specs/
 | [C/specs/format/000014](/specs/conventions/specs/format/000014_moved-rule.md) | A moved rule keeps its number | approved |
 | [C/specs/format/000015](/specs/conventions/specs/format/000015_labels.md) | Labels in a rule are fixed | approved |
 | [C/specs/format/000016](/specs/conventions/specs/format/000016_file-name.md) | The file name is number and name | approved |
-| [C/specs/format/000017](/specs/conventions/specs/format/000017_section-sign-reference.md) | Code refers to a rule with the § sign | approved |
+| [C/specs/format/000017](/specs/conventions/specs/format/000017_spec-reference.md) | Code refers to a rule with (spec <number>) | approved |
 | [C/specs/layout/000004](/specs/conventions/specs/layout/000004_tree.md) | The tree sorts by kind, then by area and topic | approved |
 | [C/specs/layout/000005](/specs/conventions/specs/layout/000005_folder-names.md) | Folder names are lower case kebab case | approved |
 | [C/specs/layout/000006](/specs/conventions/specs/layout/000006_one-place.md) | A rule is written in one place | approved |
@@ -85,6 +84,8 @@ specs/
 | [F/cli/add/000068](/specs/requirements/functional/cli/add/000068_add-copy.md) | spezi add adds the copy of a different repository | approved |
 | [F/cli/agents/000079](/specs/requirements/functional/cli/agents/000079_agents-file.md) | spezi writes the rules for agents to AGENTS.md | approved |
 | [F/cli/check/000065](/specs/requirements/functional/cli/check/000065_check-specs.md) | spezi check checks the specs | approved |
+| [F/cli/check/000093](/specs/requirements/functional/cli/check/000093_check-ste.md) | spezi check checks the rules of ASD-STE100 | approved |
+| [F/cli/check/000094](/specs/requirements/functional/cli/check/000094_own-references.md) | spezi check finds a reference to a rule of own in a file for projects | approved |
 | [F/cli/configure/000086](/specs/requirements/functional/cli/configure/000086_configure.md) | spezi configure changes the settings in spezi.toml | approved |
 | [F/cli/init/000066](/specs/requirements/functional/cli/init/000066_install-kit.md) | spezi init adds the kit to a project | approved |
 | [F/cli/install/000083](/specs/requirements/functional/cli/install/000083_install.md) | spezi install brings a project to the state of its settings | approved |
@@ -105,14 +106,6 @@ specs/
 | [F/cli/setup-ide/000089](/specs/requirements/functional/cli/setup-ide/000089_setup-ide.md) | spezi setup-ide adds the language server to Zed or VS Code | approved |
 | [F/cli/show/000071](/specs/requirements/functional/cli/show/000071_show-spec.md) | spezi show prints the full text of a spec | approved |
 | [F/cli/update/000067](/specs/requirements/functional/cli/update/000067_update-copy.md) | spezi update resolves the refs again and replaces the copies | approved |
-| [S/shared/functional/000052](/specs/style/shared/functional/000052_body-shape.md) | A function body has one shape | approved |
-| [S/shared/functional/000053](/specs/style/shared/functional/000053_readability-limit.md) | Readability limits the single expression | approved |
-| [S/shared/functional/000054](/specs/style/shared/functional/000054_bind-once.md) | A local is bound once | approved |
-| [S/shared/functional/000055](/specs/style/shared/functional/000055_no-mutation.md) | A value is not mutated | approved |
-| [S/shared/functional/000056](/specs/style/shared/functional/000056_comprehensions.md) | Comprehensions instead of loops | approved |
-| [S/shared/functional/000057](/specs/style/shared/functional/000057_exhaustive-match.md) | A branch on one value is an exhaustive match | approved |
-| [S/shared/functional/000058](/specs/style/shared/functional/000058_frozen-data.md) | Data types are frozen by default | approved |
-| [S/shared/functional/000059](/specs/style/shared/functional/000059_exceptions.md) | The exceptions of the functional style are named | approved |
 | [U/specs/lifecycle/000041](/specs/structures/specs/lifecycle/000041_status-life-cycle.md) | The status of a spec moves from draft to approved, replaced or removed | approved |
 | [U/specs/model/000040](/specs/structures/specs/model/000040_spec-model.md) | A spec has a front matter, a body and links to other specs | approved |
 | [W/kit/migrations/000090](/specs/workflow/kit/migrations/000090_migration-ci.md) | The CI migrates demo projects from each migration | approved |
@@ -123,10 +116,18 @@ specs/
 
 ## Upstream
 
-The rules of different repositories that apply to this project (000049).
+The rules of different repositories that apply to this project (spec 000049).
 
 | ID | Title | Status |
 | --- | --- | --- |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000001](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000001_body-shape.md) | A function body has one shape | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000002](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000002_readability-limit.md) | Readability limits the single expression | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000003](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000003_bind-once.md) | A local is bound once | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000004](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000004_no-mutation.md) | A value is not mutated | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000005](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000005_comprehensions.md) | Comprehensions instead of loops | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000006](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000006_exhaustive-match.md) | A branch on one value is an exhaustive match | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000007](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000007_frozen-data.md) | Data types are frozen by default | approved |
+| [github.com/frederikbeimgraben/spezi-functional:S/shared/functional/000008](/specs/.upstream/github.com/frederikbeimgraben/spezi-functional/style/shared/functional/000008_exceptions.md) | The exceptions of the functional style are named | approved |
 | [github.com/frederikbeimgraben/spezi-python:S/python/docs/000003](/specs/.upstream/github.com/frederikbeimgraben/spezi-python/style/python/docs/000003_docstrings.md) | Python code is documented in Google-style docstrings | approved |
 | [github.com/frederikbeimgraben/spezi-python:S/python/functional/000004](/specs/.upstream/github.com/frederikbeimgraben/spezi-python/style/python/functional/000004_python-means.md) | Python code uses fixed means for the functional style | approved |
 | [github.com/frederikbeimgraben/spezi-python:S/python/lint/000005](/specs/.upstream/github.com/frederikbeimgraben/spezi-python/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |

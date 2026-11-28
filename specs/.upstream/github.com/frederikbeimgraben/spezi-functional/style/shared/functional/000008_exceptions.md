@@ -12,7 +12,7 @@ scope:
 
 # The exceptions of the functional style are named
 
-The rules 000001 to 000007 must not apply to these parts:
+The rules (spec 000001) to (spec 000007) must not apply to these parts:
 
 - tests
 - `try`, `with` and `raise`
