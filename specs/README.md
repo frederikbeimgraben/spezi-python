@@ -24,13 +24,23 @@ specs/
 | ID | Title | Status |
 | --- | --- | --- |
 | [S/python/docs/000003](/specs/style/python/docs/000003_docstrings.md) | Python code is documented in Google-style docstrings | approved |
-| [S/python/errors/000008](/specs/style/python/errors/000008_exceptions.md) | Python code raises the errors of its package and catches only named classes | approved |
+| [S/python/errors/000011](/specs/style/python/errors/000011_base-exception.md) | A Python package has one base exception class | draft |
+| [S/python/errors/000012](/specs/style/python/errors/000012_entry-point-catch.md) | The entry point catches only the base exception | draft |
+| [S/python/errors/000013](/specs/style/python/errors/000013_named-except.md) | An except clause names a concrete class | draft |
+| [S/python/errors/000014](/specs/style/python/errors/000014_no-silent-except.md) | Python code does not ignore an error silently | draft |
+| [S/python/errors/000015](/specs/style/python/errors/000015_raise-from.md) | A new exception in an except clause names its cause | draft |
 | [S/python/functional/000004](/specs/style/python/functional/000004_python-means.md) | Python code uses fixed means for the functional style | approved |
-| [S/python/imports/000010](/specs/style/python/imports/000010_absolute-imports.md) | Python imports are absolute and sorted | draft |
+| [S/python/imports/000018](/specs/style/python/imports/000018_absolute-imports.md) | Python imports are absolute | draft |
+| [S/python/imports/000019](/specs/style/python/imports/000019_no-star-import.md) | Python code has no star import | draft |
+| [S/python/imports/000020](/specs/style/python/imports/000020_sorted-imports.md) | Python imports are in the order of ruff | draft |
 | [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |
 | [S/python/lint/000006](/specs/style/python/lint/000006_ruff-format.md) | ruff format changes nothing | approved |
-| [S/python/naming/000009](/specs/style/python/naming/000009_pep8-names.md) | Python names follow PEP 8 | draft |
-| [S/python/testing/000007](/specs/style/python/testing/000007_pytest-functions.md) | Python tests are pytest functions in tests/ | approved |
+| [S/python/naming/000016](/specs/style/python/naming/000016_pep8-names.md) | Python names follow the PEP 8 cases | draft |
+| [S/python/naming/000017](/specs/style/python/naming/000017_private-names.md) | A name that a module does not export starts with _ | draft |
+| [S/python/testing/000007](/specs/style/python/testing/000007_tests-folder.md) | Python tests are files test_<topic>.py in tests/ | draft |
+| [S/python/testing/000008](/specs/style/python/testing/000008_mirror-package.md) | tests/ mirrors the folders of a package with subpackages | draft |
+| [S/python/testing/000009](/specs/style/python/testing/000009_test-functions.md) | A Python test is a pytest function with assert | draft |
+| [S/python/testing/000010](/specs/style/python/testing/000010_checked-tests.md) | The code checks also apply to the tests | draft |
 | [S/python/typing/000002](/specs/style/python/typing/000002_strict-types.md) | Python code is strictly typed | approved |
 | [S/python/version/000001](/specs/style/python/version/000001_python-313.md) | Python code needs Python 3.13 or later | approved |
 
