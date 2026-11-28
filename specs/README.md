@@ -12,6 +12,8 @@ A new spec starts with
 
 ```
 specs/
+  style/
+    python/  docs, functional, lint, typing, version
   .upstream/
     github.com/frederikbeimgraben/spezi/
 ```
@@ -20,6 +22,12 @@ specs/
 
 | ID | Title | Status |
 | --- | --- | --- |
+| [S/python/docs/000003](/specs/style/python/docs/000003_docstrings.md) | Python code is documented in Google-style docstrings | approved |
+| [S/python/functional/000004](/specs/style/python/functional/000004_python-means.md) | Python code uses fixed means for the functional style | approved |
+| [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |
+| [S/python/lint/000006](/specs/style/python/lint/000006_ruff-format.md) | ruff format changes nothing | approved |
+| [S/python/typing/000002](/specs/style/python/typing/000002_strict-types.md) | Python code is strictly typed | approved |
+| [S/python/version/000001](/specs/style/python/version/000001_python-313.md) | Python code needs Python 3.13 or later | approved |
 
 ## Upstream
 
