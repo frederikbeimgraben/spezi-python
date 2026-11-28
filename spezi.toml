@@ -50,3 +50,6 @@ envrc = true
 
 [upstream."github.com/frederikbeimgraben/spezi"]
 ref = "main"
+
+[upstream."github.com/frederikbeimgraben/spezi-functional"]
+ref = "main"

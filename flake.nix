@@ -3,7 +3,7 @@
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
   # The spezi command of the kit. The ref must be the commit in spezi.lock.
-  inputs.spezi.url = "github:frederikbeimgraben/spezi/c158ad622c58e8a9386cc2d2e24826295ba4421c";
+  inputs.spezi.url = "github:frederikbeimgraben/spezi/ddb8d7ca1687fbe5a50005e9eb7904d61b332874";
 
   outputs =
     { nixpkgs, spezi, ... }:
