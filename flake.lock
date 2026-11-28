@@ -32,29 +32,29 @@
         "type": "github"
       }
     },
+    "root": {
+      "inputs": {
+        "nixpkgs": "nixpkgs",
+        "spezi": "spezi"
+      }
+    },
     "spezi": {
       "inputs": {
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1795879579,
-        "narHash": "sha256-H4pBMAdVcVE67HbPxVghDswnq/nUkEFIBkE0wXG6FtM=",
+        "lastModified": 1795884026,
+        "narHash": "sha256-8pxDxN6AXjLeswTY2o0mv30xpsNTO7YssdiTqS1z6LI=",
         "owner": "frederikbeimgraben",
         "repo": "spezi",
-        "rev": "c158ad622c58e8a9386cc2d2e24826295ba4421c",
+        "rev": "ddb8d7ca1687fbe5a50005e9eb7904d61b332874",
         "type": "github"
       },
       "original": {
         "owner": "frederikbeimgraben",
         "repo": "spezi",
-        "rev": "c158ad622c58e8a9386cc2d2e24826295ba4421c",
+        "rev": "ddb8d7ca1687fbe5a50005e9eb7904d61b332874",
         "type": "github"
-      }
-    },
-    "root": {
-      "inputs": {
-        "nixpkgs": "nixpkgs",
-        "spezi": "spezi"
       }
     }
   },

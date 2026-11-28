@@ -16,4 +16,4 @@ jobs:
         with:
           fetch-depth: 0
       - uses: cachix/install-nix-action@v31
-      - run: nix run github:frederikbeimgraben/spezi/c158ad622c58e8a9386cc2d2e24826295ba4421c -- check
+      - run: nix run github:frederikbeimgraben/spezi/ddb8d7ca1687fbe5a50005e9eb7904d61b332874 -- check
