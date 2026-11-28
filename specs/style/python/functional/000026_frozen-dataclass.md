@@ -2,7 +2,7 @@
 id: "000026"
 title: A Python data type is a frozen dataclass with slots
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

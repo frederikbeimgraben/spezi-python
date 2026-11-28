@@ -2,7 +2,7 @@
 id: "000024"
 title: Python code builds a value with a comprehension
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

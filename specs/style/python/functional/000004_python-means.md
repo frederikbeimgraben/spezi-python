@@ -2,7 +2,7 @@
 id: "000004"
 title: Python code binds a local once
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

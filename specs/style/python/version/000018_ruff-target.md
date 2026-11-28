@@ -2,7 +2,7 @@
 id: "000018"
 title: The target version of ruff is Python 3.13
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

@@ -2,7 +2,7 @@
 id: "000025"
 title: A match that the type checker cannot see as exhaustive ends with assert_never
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

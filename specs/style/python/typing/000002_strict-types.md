@@ -2,7 +2,7 @@
 id: "000002"
 title: basedpyright reports no error
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

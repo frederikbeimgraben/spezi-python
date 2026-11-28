@@ -2,7 +2,7 @@
 id: "000022"
 title: A function body holds no comment
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

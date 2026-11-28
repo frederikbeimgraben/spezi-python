@@ -2,7 +2,7 @@
 id: "000034"
 title: Each exception class of a package is a subclass of its base exception
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

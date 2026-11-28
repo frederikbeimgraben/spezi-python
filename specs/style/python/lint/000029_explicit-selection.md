@@ -2,7 +2,7 @@
 id: "000029"
 title: The rule selection of ruff is an explicit list
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

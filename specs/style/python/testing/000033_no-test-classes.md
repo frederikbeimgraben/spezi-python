@@ -2,7 +2,7 @@
 id: "000033"
 title: A Python test is not in a class
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

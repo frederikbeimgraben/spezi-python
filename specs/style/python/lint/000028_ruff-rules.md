@@ -2,7 +2,7 @@
 id: "000028"
 title: The rule selection of ruff holds these rules
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

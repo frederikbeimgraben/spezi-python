@@ -2,7 +2,7 @@
 id: "000032"
 title: A Python test checks its result with assert
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

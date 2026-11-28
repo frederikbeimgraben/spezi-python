@@ -2,7 +2,7 @@
 id: "000021"
 title: A closed set of values is an Enum or a Literal
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

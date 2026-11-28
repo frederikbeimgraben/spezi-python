@@ -2,7 +2,7 @@
 id: "000023"
 title: Python code changes no value in place
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

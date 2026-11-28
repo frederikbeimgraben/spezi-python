@@ -2,7 +2,7 @@
 id: "000027"
 title: A collection field has the type tuple, frozenset or Mapping
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

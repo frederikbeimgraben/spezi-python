@@ -2,7 +2,7 @@
 id: "000010"
 title: The code checks also apply to the tests
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null
