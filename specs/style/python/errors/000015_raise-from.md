@@ -2,7 +2,7 @@
 id: "000015"
 title: A new exception in an except clause names its cause
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null
