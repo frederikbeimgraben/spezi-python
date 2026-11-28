@@ -27,7 +27,7 @@ specs/
 | [S/python/functional/000004](/specs/style/python/functional/000004_python-means.md) | Python code uses fixed means for the functional style | approved |
 | [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |
 | [S/python/lint/000006](/specs/style/python/lint/000006_ruff-format.md) | ruff format changes nothing | approved |
-| [S/python/testing/000007](/specs/style/python/testing/000007_pytest-functions.md) | Python tests are pytest functions in tests/ | draft |
+| [S/python/testing/000007](/specs/style/python/testing/000007_pytest-functions.md) | Python tests are pytest functions in tests/ | approved |
 | [S/python/typing/000002](/specs/style/python/typing/000002_strict-types.md) | Python code is strictly typed | approved |
 | [S/python/version/000001](/specs/style/python/version/000001_python-313.md) | Python code needs Python 3.13 or later | approved |
 
