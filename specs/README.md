@@ -27,7 +27,7 @@ specs/
 | [S/python/errors/000011](/specs/style/python/errors/000011_base-exception.md) | A Python package has one base exception class | approved |
 | [S/python/errors/000012](/specs/style/python/errors/000012_entry-point-catch.md) | The entry point catches only the base exception | approved |
 | [S/python/functional/000004](/specs/style/python/functional/000004_python-means.md) | Python code uses fixed means for the functional style | approved |
-| [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | draft |
+| [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |
 | [S/python/lint/000006](/specs/style/python/lint/000006_ruff-format.md) | ruff format changes nothing | approved |
 | [S/python/naming/000017](/specs/style/python/naming/000017_private-names.md) | A name that a module does not export starts with _ | approved |
 | [S/python/testing/000007](/specs/style/python/testing/000007_tests-folder.md) | Python tests are files test_<topic>.py in tests/ | approved |

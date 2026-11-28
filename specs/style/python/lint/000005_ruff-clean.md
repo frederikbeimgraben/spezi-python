@@ -2,7 +2,7 @@
 id: "000005"
 title: ruff reports no warning
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null
