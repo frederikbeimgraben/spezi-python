@@ -2,7 +2,7 @@
 id: "000016"
 title: Python names follow the PEP 8 cases
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

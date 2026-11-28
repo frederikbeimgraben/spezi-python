@@ -30,13 +30,13 @@ specs/
 | [S/python/errors/000014](/specs/style/python/errors/000014_no-silent-except.md) | Python code does not ignore an error silently | approved |
 | [S/python/errors/000015](/specs/style/python/errors/000015_raise-from.md) | A new exception in an except clause names its cause | approved |
 | [S/python/functional/000004](/specs/style/python/functional/000004_python-means.md) | Python code uses fixed means for the functional style | approved |
-| [S/python/imports/000018](/specs/style/python/imports/000018_absolute-imports.md) | Python imports are absolute | draft |
-| [S/python/imports/000019](/specs/style/python/imports/000019_no-star-import.md) | Python code has no star import | draft |
-| [S/python/imports/000020](/specs/style/python/imports/000020_sorted-imports.md) | Python imports are in the order of ruff | draft |
+| [S/python/imports/000018](/specs/style/python/imports/000018_absolute-imports.md) | Python imports are absolute | approved |
+| [S/python/imports/000019](/specs/style/python/imports/000019_no-star-import.md) | Python code has no star import | approved |
+| [S/python/imports/000020](/specs/style/python/imports/000020_sorted-imports.md) | Python imports are in the order of ruff | approved |
 | [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |
 | [S/python/lint/000006](/specs/style/python/lint/000006_ruff-format.md) | ruff format changes nothing | approved |
-| [S/python/naming/000016](/specs/style/python/naming/000016_pep8-names.md) | Python names follow the PEP 8 cases | draft |
-| [S/python/naming/000017](/specs/style/python/naming/000017_private-names.md) | A name that a module does not export starts with _ | draft |
+| [S/python/naming/000016](/specs/style/python/naming/000016_pep8-names.md) | Python names follow the PEP 8 cases | approved |
+| [S/python/naming/000017](/specs/style/python/naming/000017_private-names.md) | A name that a module does not export starts with _ | approved |
 | [S/python/testing/000007](/specs/style/python/testing/000007_tests-folder.md) | Python tests are files test_<topic>.py in tests/ | approved |
 | [S/python/testing/000008](/specs/style/python/testing/000008_mirror-package.md) | tests/ mirrors the folders of a package with subpackages | approved |
 | [S/python/testing/000009](/specs/style/python/testing/000009_test-functions.md) | A Python test is a pytest function with assert | approved |

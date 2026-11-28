@@ -2,7 +2,7 @@
 id: "000020"
 title: Python imports are in the order of ruff
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

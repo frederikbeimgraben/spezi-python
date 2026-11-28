@@ -2,7 +2,7 @@
 id: "000017"
 title: A name that a module does not export starts with _
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null

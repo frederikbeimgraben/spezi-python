@@ -2,7 +2,7 @@
 id: "000019"
 title: Python code has no star import
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null
