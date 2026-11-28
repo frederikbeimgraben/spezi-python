@@ -8,6 +8,6 @@ hash = "sha256-RYsyzMc2UK1dJK/XC9lGevqJDAp4obMcH6DpKXiXb6o="
 
 [upstream."github.com/frederikbeimgraben/spezi-functional"]
 ref = "main"
-commit = "08b895ab40ec449ec9e58564d97f735608dd249a"
+commit = "788c498198ae22abf8de369415d1b62c7c025d6b"
 include = []
-hash = "sha256-0DL6E7cs2UzbM3ghlzvdSf/oR5pr/s5WhcTQirvsh5o="
+hash = "sha256-Q21kULQpP4dXu8QU/LHjYvpRmLGQgTJiRaO2jPYS7nU="
