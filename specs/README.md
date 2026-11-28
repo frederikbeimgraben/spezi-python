@@ -13,7 +13,7 @@ A new spec starts with
 ```
 specs/
   style/
-    python/  docs, errors, functional, imports, lint, naming, testing, typing, version
+    python/  docs, errors, functional, lint, naming, testing, typing, version
   .upstream/
     github.com/frederikbeimgraben/spezi/
     github.com/frederikbeimgraben/spezi-functional/
@@ -27,12 +27,8 @@ specs/
 | [S/python/errors/000011](/specs/style/python/errors/000011_base-exception.md) | A Python package has one base exception class | approved |
 | [S/python/errors/000012](/specs/style/python/errors/000012_entry-point-catch.md) | The entry point catches only the base exception | approved |
 | [S/python/functional/000004](/specs/style/python/functional/000004_python-means.md) | Python code uses fixed means for the functional style | approved |
-| [S/python/imports/000018](/specs/style/python/imports/000018_absolute-imports.md) | Python imports are absolute | approved |
-| [S/python/imports/000019](/specs/style/python/imports/000019_no-star-import.md) | Python code has no star import | approved |
-| [S/python/imports/000020](/specs/style/python/imports/000020_sorted-imports.md) | Python imports are in the order of ruff | approved |
-| [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |
+| [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | draft |
 | [S/python/lint/000006](/specs/style/python/lint/000006_ruff-format.md) | ruff format changes nothing | approved |
-| [S/python/naming/000016](/specs/style/python/naming/000016_pep8-names.md) | Python names follow the PEP 8 cases | approved |
 | [S/python/naming/000017](/specs/style/python/naming/000017_private-names.md) | A name that a module does not export starts with _ | approved |
 | [S/python/testing/000007](/specs/style/python/testing/000007_tests-folder.md) | Python tests are files test_<topic>.py in tests/ | approved |
 | [S/python/testing/000008](/specs/style/python/testing/000008_mirror-package.md) | tests/ mirrors the folders of a package with subpackages | approved |
