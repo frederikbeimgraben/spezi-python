@@ -53,7 +53,7 @@ specs/
 | [S/python/typing/000035](/specs/style/python/typing/000035_strict-mode.md) | basedpyright checks in the strict mode | approved |
 | [S/python/version/000001](/specs/style/python/version/000001_python-313.md) | Python code needs Python 3.13 or later | approved |
 | [S/python/version/000018](/specs/style/python/version/000018_ruff-target.md) | The target version of ruff is Python 3.13 | approved |
-| [S/python/version/000019](/specs/style/python/version/000019_basedpyright-target.md) | The Python version of basedpyright is 3.13 | draft |
+| [S/python/version/000019](/specs/style/python/version/000019_basedpyright-target.md) | The Python version of basedpyright is 3.13 | approved |
 
 ## Upstream
 
