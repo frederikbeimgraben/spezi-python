@@ -27,10 +27,10 @@ specs/
 | [S/python/functional/000004](/specs/style/python/functional/000004_python-means.md) | Python code uses fixed means for the functional style | approved |
 | [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |
 | [S/python/lint/000006](/specs/style/python/lint/000006_ruff-format.md) | ruff format changes nothing | approved |
-| [S/python/testing/000007](/specs/style/python/testing/000007_tests-folder.md) | Python tests are files test_<topic>.py in tests/ | draft |
-| [S/python/testing/000008](/specs/style/python/testing/000008_mirror-package.md) | tests/ mirrors the folders of a package with subpackages | draft |
-| [S/python/testing/000009](/specs/style/python/testing/000009_test-functions.md) | A Python test is a pytest function with assert | draft |
-| [S/python/testing/000010](/specs/style/python/testing/000010_checked-tests.md) | The code checks also apply to the tests | draft |
+| [S/python/testing/000007](/specs/style/python/testing/000007_tests-folder.md) | Python tests are files test_<topic>.py in tests/ | approved |
+| [S/python/testing/000008](/specs/style/python/testing/000008_mirror-package.md) | tests/ mirrors the folders of a package with subpackages | approved |
+| [S/python/testing/000009](/specs/style/python/testing/000009_test-functions.md) | A Python test is a pytest function with assert | approved |
+| [S/python/testing/000010](/specs/style/python/testing/000010_checked-tests.md) | The code checks also apply to the tests | approved |
 | [S/python/typing/000002](/specs/style/python/typing/000002_strict-types.md) | Python code is strictly typed | approved |
 | [S/python/version/000001](/specs/style/python/version/000001_python-313.md) | Python code needs Python 3.13 or later | approved |
 
