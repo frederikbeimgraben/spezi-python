@@ -13,7 +13,7 @@ A new spec starts with
 ```
 specs/
   style/
-    python/  docs, errors, functional, lint, naming, testing, typing, version
+    python/  docs, errors, functional, imports, lint, naming, testing, typing, version
   .upstream/
     github.com/frederikbeimgraben/spezi/
     github.com/frederikbeimgraben/spezi-functional/
@@ -26,9 +26,10 @@ specs/
 | [S/python/docs/000003](/specs/style/python/docs/000003_docstrings.md) | Python code is documented in Google-style docstrings | approved |
 | [S/python/errors/000008](/specs/style/python/errors/000008_exceptions.md) | Python code raises the errors of its package and catches only named classes | approved |
 | [S/python/functional/000004](/specs/style/python/functional/000004_python-means.md) | Python code uses fixed means for the functional style | approved |
+| [S/python/imports/000010](/specs/style/python/imports/000010_absolute-imports.md) | Python imports are absolute and sorted | draft |
 | [S/python/lint/000005](/specs/style/python/lint/000005_ruff-clean.md) | ruff reports no warning | approved |
 | [S/python/lint/000006](/specs/style/python/lint/000006_ruff-format.md) | ruff format changes nothing | approved |
-| [S/python/naming/000009](/specs/style/python/naming/000009_names-and-imports.md) | Python names follow PEP 8 and imports are absolute | approved |
+| [S/python/naming/000009](/specs/style/python/naming/000009_pep8-names.md) | Python names follow PEP 8 | draft |
 | [S/python/testing/000007](/specs/style/python/testing/000007_pytest-functions.md) | Python tests are pytest functions in tests/ | approved |
 | [S/python/typing/000002](/specs/style/python/typing/000002_strict-types.md) | Python code is strictly typed | approved |
 | [S/python/version/000001](/specs/style/python/version/000001_python-313.md) | Python code needs Python 3.13 or later | approved |
