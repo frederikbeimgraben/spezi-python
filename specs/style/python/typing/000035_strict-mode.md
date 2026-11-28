@@ -2,7 +2,7 @@
 id: "000035"
 title: basedpyright checks in the strict mode
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-11-28
 implementation: null
