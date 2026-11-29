@@ -40,8 +40,8 @@ specs/
 | [S/python/lint/000029](/specs/style/python/lint/000029_explicit-selection.md) | The rule selection of ruff is an explicit list | approved |
 | [S/python/lint/000030](/specs/style/python/lint/000030_noqa.md) | Code turns off a ruff rule only when it cannot obey it | approved |
 | [S/python/naming/000017](/specs/style/python/naming/000017_private-names.md) | A name that a module does not export starts with _ | approved |
-| [S/python/testing/000007](/specs/style/python/testing/000007_tests-folder.md) | Python tests are in tests/ | approved |
-| [S/python/testing/000008](/specs/style/python/testing/000008_mirror-package.md) | tests/ mirrors the folders of a package with subpackages | approved |
+| [S/python/testing/000007](/specs/style/python/testing/000007_tests-folder.md) | Python tests are in tests/ | draft |
+| [S/python/testing/000008](/specs/style/python/testing/000008_mirror-package.md) | tests/ mirrors the folders of a package with subpackages | draft |
 | [S/python/testing/000009](/specs/style/python/testing/000009_test-functions.md) | A Python test is a function test_<behavior> | approved |
 | [S/python/testing/000010](/specs/style/python/testing/000010_checked-tests.md) | The code checks also apply to the tests | approved |
 | [S/python/testing/000031](/specs/style/python/testing/000031_test-file-names.md) | A Python test file has the name test_<topic>.py | approved |
