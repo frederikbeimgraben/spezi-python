@@ -2,7 +2,7 @@
 id: "000012"
 title: The entry point catches only three exceptions
 kind: style
-status: draft
+status: approved
 owner: frederikbeimgraben
 updated: 2026-12-01
 implementation: null
