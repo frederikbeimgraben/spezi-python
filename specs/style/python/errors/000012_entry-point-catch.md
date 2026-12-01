@@ -2,9 +2,9 @@
 id: "000012"
 title: The entry point catches only three exceptions
 kind: style
-status: approved
+status: draft
 owner: frederikbeimgraben
-updated: 2026-11-29
+updated: 2026-12-01
 implementation: null
 scope:
   - specs/
@@ -16,7 +16,7 @@ The command line entry point of a Python package must catch no exception other t
 
 | Exception | What the entry point does |
 | --- | --- |
-| The base exception class of (spec 000011) | It shows the message of the error. |
+| The base exception class of the package (spec 000011) | It shows the message of the error. |
 | `OSError` | It shows one line with the cause and no traceback. |
 | `KeyboardInterrupt` | It stops with the exit code 130 and shows no traceback. |
 
