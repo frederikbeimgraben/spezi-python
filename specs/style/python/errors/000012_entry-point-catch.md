@@ -20,8 +20,6 @@ The command line entry point of a Python package must catch no exception other t
 | `OSError` | It shows one line with the cause and no traceback. |
 | `KeyboardInterrupt` | It stops with the exit code 130 and shows no traceback. |
 
-Reason: An expected error shows a message. A full disk and Ctrl+C are not errors of the program,
-so one line is sufficient for a person. Each other error stops the program with its traceback,
-so a person sees it.
+Reason: An expected error shows a message. A full disk and Ctrl+C are not errors of the program, so one line is sufficient for a person. Each other error stops the program with its traceback, so a person sees it.
 
 Test: A review checks the entry point.

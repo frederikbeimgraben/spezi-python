@@ -4,7 +4,7 @@ title: A spec has a front matter, a body and links to other specs
 kind: structure
 status: approved
 owner: frederikbeimgraben
-updated: 2026-11-28
+updated: 2026-11-29
 diagram: class
 implementation:
   - src/spezi/project.py
@@ -19,8 +19,7 @@ scope:
 
 # A spec has a front matter, a body and links to other specs
 
-The class `Spec` in `src/spezi/project.py` and the keys of the templates must agree with this
-diagram.
+The class `Spec` in `src/spezi/project.py` and the keys of the templates must agree with this diagram.
 
 ## Diagram
 
@@ -32,9 +31,14 @@ classDiagram
     +body: string
   }
   class FrontMatter {
+    +id: string
     +title: string
     +owner: string
     +updated: date
+    +version: string
+    +media_type: string
+    +diagram: string
+    +tests: list~string~
     +implementation: list~string~
     +scope: list~string~
   }
@@ -79,7 +83,6 @@ classDiagram
 | `Kind` | specs/conventions/specs/layout/000004_tree.md | The type of a spec, given by its kind folder (spec 000004). |
 | `SchemaFile` | specs/.templates/TEMPLATE-protocol.md | The JSON Schema beside a protocol spec of a JSON format (spec 000028). |
 
-Reason: The diagram shows in one view how the parts of a spec and the links between specs fit
-together.
+Reason: The diagram shows in one view how the parts of a spec and the links between specs fit together.
 
 Test: Review. `spezi check` checks the keys (spec 000009).
